@@ -48,7 +48,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    cursor: none; /* Hide default cursor for custom cursor */
 }
 
 html {
@@ -84,59 +83,6 @@ ul {
 img {
     display: block;
     max-width: 100%;
-}
-
-/* Custom Cursor */
-.custom-cursor {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 8px;
-    height: 8px;
-    background: var(--cream);
-    border-radius: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    z-index: 9999;
-    transition: width 0.3s, height 0.3s, background 0.3s;
-}
-
-.custom-cursor-follower {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 40px;
-    height: 40px;
-    border: 1px solid rgba(247, 239, 224, 0.55);
-    border-radius: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    z-index: 9998;
-    transition: width 0.3s, height 0.3s, border-color 0.3s, transform 0.1s linear;
-}
-
-.custom-cursor.hover {
-    width: 60px;
-    height: 60px;
-    background: rgba(247, 239, 224, 0.25);
-    mix-blend-mode: exclusion;
-}
-
-.custom-cursor-follower.hover {
-    width: 80px;
-    height: 80px;
-    border-color: var(--cream);
-}
-
-/* 3D Canvas Background */
-#bg-canvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    z-index: -1;
-    pointer-events: none;
 }
 
 /* Preloader */

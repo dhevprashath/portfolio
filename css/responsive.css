@@ -152,13 +152,4 @@
     .scroll-indicator {
         display: none;
     }
-
-    /* Hide custom cursor on touch devices */
-    .custom-cursor, .custom-cursor-follower {
-        display: none !important;
-    }
-
-    * {
-        cursor: auto !important;
-    }
 }
