@@ -27,9 +27,9 @@
     --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.3));
 
     /* Typography */
-    --font-heading: 'Pixelify Sans', 'Courier New', monospace;
+    --font-heading: 'Anton', 'Arial Black', sans-serif;
     --font-script: 'Yellowtail', cursive;
-    --font-body: 'Pixelify Sans', 'Courier New', monospace;
+    --font-body: 'Inter', sans-serif;
 
     /* Effects */
     --glass-border: 1px solid rgba(44, 18, 18, 0.09);
@@ -445,8 +445,8 @@ img {
 
 .hero-title {
     font-family: var(--font-heading);
-    font-size: clamp(2.25rem, 6vw, 5.5rem);
-    line-height: 1;
+    font-size: clamp(2.5rem, 7vw, 6.5rem);
+    line-height: 0.95;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--cream);
