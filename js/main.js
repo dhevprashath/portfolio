@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 3. Typewriter Effect
-    const phrases = ["AI & Machine Learning Student", "Backend Developer", "Java Developer", "MERN Stack Developer", "Problem Solver"];
+    const phrases = ["AI & Software Developer", "AI & Machine Learning Student", "Java Developer", "MERN Stack Developer", "Problem Solver"];
     let phraseIndex = 0;
     let letterIndex = 0;
     let currentPhrase = "";

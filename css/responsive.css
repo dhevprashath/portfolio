@@ -3,7 +3,7 @@
 /* Laptop / Desktop */
 @media screen and (max-width: 1200px) {
     .hero-title {
-        font-size: clamp(3rem, 9vw, 6rem);
+        font-size: clamp(2.5rem, 7vw, 5rem);
     }
 
     .display-title {
@@ -88,8 +88,8 @@
 /* Mobile */
 @media screen and (max-width: 768px) {
     .hero-title {
-        font-size: clamp(2.75rem, 13vw, 4rem);
-        letter-spacing: 2px;
+        font-size: clamp(2rem, 10vw, 3.5rem);
+        letter-spacing: 1px;
     }
 
     .hero-subtitle {
