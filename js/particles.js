@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const scene = new THREE.Scene();
     
-    // Add soft fog for depth
-    scene.fog = new THREE.FogExp2(0x050505, 0.0015);
+    // Add soft fog for depth (matches the deep red page background)
+    scene.fog = new THREE.FogExp2(0x7d1515, 0.0015);
 
     const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
     camera.position.z = 50;
@@ -21,8 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const posArray = new Float32Array(particlesCount * 3);
     const colorArray = new Float32Array(particlesCount * 3);
 
-    const color1 = new THREE.Color(0x00f0ff); // Electric Blue
-    const color2 = new THREE.Color(0x8a2be2); // Purple
+    const color1 = new THREE.Color(0xf7efe0); // Beige / cream
+    const color2 = new THREE.Color(0xe0a899); // Warm soft red
 
     for(let i = 0; i < particlesCount * 3; i+=3) {
         // Positions (spread widely)
@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
         size: 0.5,
         vertexColors: true,
         transparent: true,
-        opacity: 0.8,
+        opacity: 0.35,
         blending: THREE.AdditiveBlending
     });
 

@@ -26,8 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
             // Success animation
             btnText.textContent = "Sent Successfully!";
-            submitBtn.style.backgroundColor = "var(--accent-electric-blue)";
-            submitBtn.style.color = "var(--bg-primary)";
+            submitBtn.style.backgroundColor = "var(--red-accent)";
+            submitBtn.style.color = "var(--cream)";
             
             // Reset form
             this.reset();
@@ -51,8 +51,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }).then(
             (response) => {
                 btnText.textContent = "Sent Successfully!";
-                submitBtn.style.backgroundColor = "var(--accent-electric-blue)";
-                submitBtn.style.color = "var(--bg-primary)";
+                submitBtn.style.backgroundColor = "var(--red-accent)";
+                submitBtn.style.color = "var(--cream)";
                 contactForm.reset();
                 setTimeout(() => {
                     submitBtn.disabled = false;

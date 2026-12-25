@@ -5,13 +5,23 @@ window.initHeroAnimations = function() {
     const tl = gsap.timeline();
 
     // Hero Text Reveal
-    tl.fromTo('.hero-greeting', 
-        { y: 50, opacity: 0 }, 
-        { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }
+    tl.fromTo('.hero .script-tag', 
+        { y: 30, opacity: 0 }, 
+        { y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }
     )
-    .fromTo('.hero-name', 
-        { y: 50, opacity: 0 }, 
-        { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" },
+    .fromTo('.hero-title', 
+        { y: 60, opacity: 0 }, 
+        { y: 0, opacity: 1, duration: 0.9, ease: "power3.out" },
+        "-=0.45"
+    )
+    .fromTo('.hero-photo', 
+        { scale: 0.92, opacity: 0 }, 
+        { scale: 1, opacity: 1, duration: 1, ease: "power3.out" },
+        "-=0.7"
+    )
+    .fromTo('.hero-meta', 
+        { y: 20, opacity: 0 }, 
+        { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" },
         "-=0.6"
     )
     .fromTo('.hero-subtitle', 
